@@ -9,9 +9,17 @@
 <p>A sourced, human-led career and reskilling guide for the AI era.</p>
 
 [![CI](https://github.com/pecel-lelele/adept/actions/workflows/ci.yml/badge.svg)](https://github.com/pecel-lelele/adept/actions/workflows/ci.yml)
-[![Next.js](https://img.shields.io/badge/Next.js-16-18231c)](src/web/package.json)
-[![FastAPI](https://img.shields.io/badge/FastAPI-Python%203.11-087E78)](src/api/app/main.py)
-[![License](https://img.shields.io/badge/License-Apache%202.0-294E37)](LICENSE)
+[![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js&logoColor=white)](src/web/package.json)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](src/web/package.json)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](src/web/package.json)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)](src/web/package.json)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)](src/api/app/main.py)
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](pyproject.toml)
+[![Pydantic](https://img.shields.io/badge/Pydantic-v2-E92063?logo=pydantic&logoColor=white)](pyproject.toml)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16_%2B_pgvector-4169E1?logo=postgresql&logoColor=white)](docker-compose.db.yml)
+[![Replit](https://img.shields.io/badge/Deployed_on-Replit-F26207?logo=replit&logoColor=white)](https://replit.com)
+[![RunPod](https://img.shields.io/badge/Serverless-RunPod-6B46C1?logo=runpod&logoColor=white)](https://runpod.io)
+[![License](https://img.shields.io/badge/License-Apache_2.0-294E37)](LICENSE)
 
 </div>
 
