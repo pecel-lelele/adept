@@ -19,7 +19,7 @@
 > [Technical declaration (Word)](submission/SDC2026_Pecel-Lele_TechDeclaration.docx) ·
 > [Replit proof of use](submission/SDC2026_PecelLele_Replit_POU.pdf) ·
 > [RunPod proof of use](submission/SDC2026_PecelLele_Runpod_POU.pdf) ·
-> [PRD](submission/SDC2026_Pecel-Lele_prd.pdf).
+> [PRD](submission/SDC2026_Pecel-Lele_PRD.pdf).
 > The checked-in PDFs are historical exports. Use the deliverables checklist to confirm
 > final versions, signatures and judge access before submitting.
 
