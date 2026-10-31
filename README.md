@@ -43,7 +43,7 @@
 | Hosted demo | https://adept-my.replit.app |
 | Replit project | https://replit.com/@kylomaxcellino/adept |
 | RunPod endpoints | https://api.runpod.ai/v2/ta14jd0by2ijl2 · https://api.runpod.ai/v2/b1dd8hy2hqo1nb/openai/v1 |
-| Slides | (https://drive.google.com/drive/folders/1oNEOcD5OXCK-iAAPoj3aXihO1cW77bTn?usp=sharing |
+| Slides | https://drive.google.com/drive/folders/1glbqo3A74RbrvcnIPGUpJyMfAIInqvR4?usp=drive_link |
 | Demo and pitch videos | https://drive.google.com/drive/folders/1tdSaHsHd1towg-bKghHUuSNn7jbI-LfN?usp=sharing |
 | Operations | [Replit](replit.md) · [RunPod/MiniLM](src/pipelines/trends/runpod/DEPLOYMENT_HANDOFF.md) |
 
