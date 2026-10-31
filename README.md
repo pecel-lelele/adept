@@ -17,9 +17,9 @@
 
 > **Submission hub:** [Final report (Word)](submission/SDC2026_Pecel-Lele_Final.docx) ·
 > [Technical declaration (Word)](submission/SDC2026_Pecel-Lele_TechDeclaration.docx) ·
-> [Replit proof of use](submission/SDC2026_Pecel%20Lele_Replit_POU.pdf) ·
-> [RunPod proof of use](submission/SDC2026_Pecel%20Lele_Runpod_POU.pdf) ·
-> [Deliverables and remaining checks](docs/submission/submission-deliverables.md).
+> [Replit proof of use](submission/SDC2026_PecelLele_Replit_POU.pdf) ·
+> [RunPod proof of use](submission/SDC2026_PecelLele_Runpod_POU.pdf) ·
+> [PRD](submission/SDC2026_Pecel-Lele_prd.pdf).
 > The checked-in PDFs are historical exports. Use the deliverables checklist to confirm
 > final versions, signatures and judge access before submitting.
 
@@ -44,7 +44,7 @@
 | Replit project | https://replit.com/@kylomaxcellino/adept |
 | RunPod endpoints | https://api.runpod.ai/v2/ta14jd0by2ijl2 · https://api.runpod.ai/v2/b1dd8hy2hqo1nb/openai/v1 |
 | Slides | https://drive.google.com/drive/folders/1glbqo3A74RbrvcnIPGUpJyMfAIInqvR4?usp=drive_link |
-| Demo and pitch videos | https://drive.google.com/drive/folders/1tdSaHsHd1towg-bKghHUuSNn7jbI-LfN?usp=sharing |
+| Demo and pitch videos | https://youtu.be/gNILgFVS8rk |
 | Operations | [Replit](replit.md) · [RunPod/MiniLM](src/pipelines/trends/runpod/DEPLOYMENT_HANDOFF.md) |
 
 ## Overview
