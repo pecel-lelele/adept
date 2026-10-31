@@ -6,7 +6,7 @@ import { SiteFooter, SiteHeader } from "@/components/shell/Site";
 export async function PublicInfoView({ kind }: { kind: "terms" | "faq" }) {
   const t = await getTranslations("publicPages");
   const faq = await getTranslations("ui.landing");
-  return <div className="a-page"><SiteHeader /><main id="a-main" className="a-wrap a-section" style={{ maxWidth: "54rem" }}>
+  return <div className="a-page"><SiteHeader /><main id="a-main" className="a-wrap a-section a-page-enter" style={{ maxWidth: "54rem" }}>
     <h1>{t(kind)}</h1><p>{t(kind === "terms" ? "intro" : "faqIntro")}</p>
     {kind === "terms" ? <>
       <p className="a-muted a-small">{t("updated")}</p>

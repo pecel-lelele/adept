@@ -9,6 +9,7 @@ import { getAccount } from "@/lib/auth/account";
 import { LocaleSwitcher } from "../LocaleSwitcher";
 import { BrandLogo } from "./Brand";
 import { SiteMenu } from "./SiteMenu";
+import { SiteLink } from "./SiteLink";
 
 /**
  * Public header (partner design), pinned while scrolling: logo, section links, the audience
@@ -29,11 +30,11 @@ export async function SiteHeader({
   const home = account ? member?.chosen ? (member.chosen.role === "member" ? "/work" : "/org") : account.kind === "org_admin" ? "/org" : "/app" : null;
   const links = (
     <>
-      <Link href="/#features">{t("landing.navFeatures")}</Link>
-      <Link href="/#how">{t("landing.navHow")}</Link>
-      <Link href="/faq">{t("landing.navFaq")}</Link>
-      <Link href="/about">{t("landing.navAbout")}</Link>
-      <Link href="/impact">{impact("footerLink")}</Link>
+      <SiteLink href="/#features">{t("landing.navFeatures")}</SiteLink>
+      <SiteLink href="/#how">{t("landing.navHow")}</SiteLink>
+      <SiteLink href="/faq">{t("landing.navFaq")}</SiteLink>
+      <SiteLink href="/about">{t("landing.navAbout")}</SiteLink>
+      <SiteLink href="/impact">{impact("footerLink")}</SiteLink>
     </>
   );
   const homeLink = home ? (
@@ -44,7 +45,7 @@ export async function SiteHeader({
   return (
     <header className="a-site-head">
       <div className="a-wrap a-site-head-in">
-        <BrandLogo href="/" label={t("shell.brandHome")} />
+        <BrandLogo href="/" label={t("shell.brandHome")} publicSite />
         <nav className="a-site-nav" aria-label={t("landing.navHow")}>
           {links}
         </nav>
@@ -121,30 +122,30 @@ export async function SiteFooter({ note }: { note?: ReactNode }) {
       <div className="a-wrap">
         <div className="a-site-foot-top">
           <div>
-            <BrandLogo href="/" label={tu("shell.brandHome")} />
+            <BrandLogo href="/" label={tu("shell.brandHome")} publicSite />
             <p>{t("footTag")}</p>
           </div>
           <div>
             <b>{t("footPlatform")}</b>
-            <Link href="/">{t("footForMe")}</Link>
-            <Link href="/?for=teams">{t("footForTeam")}</Link>
-            <Link href="/#how">{t("navHow")}</Link>
+            <SiteLink href="/?for=me">{t("footForMe")}</SiteLink>
+            <SiteLink href="/?for=teams">{t("footForTeam")}</SiteLink>
+            <SiteLink href="/#how">{t("navHow")}</SiteLink>
           </div>
           <div>
             <b>{t("footExplore")}</b>
-            <Link href="/#start">{t("ctaUpload")}</Link>
+            <SiteLink href="/?for=me#start">{t("ctaUpload")}</SiteLink>
             <Link href={account?.kind === "org_admin" ? "/org/radar" : "/app/radar"}>{tn("radar")}</Link>
-            <Link href="/faq">{t("navFaq")}</Link>
+            <SiteLink href="/faq">{t("navFaq")}</SiteLink>
           </div>
           <div>
             <b>{t("footTrust")}</b>
-            <Link href="/about">
+            <SiteLink href="/about">
               {t("footMethods")} <ArrowUpRight size={13} aria-hidden />
-            </Link>
+            </SiteLink>
             <span>{t("footHuman")}</span>
-            <Link href="/impact">{impact("footerLink")}</Link>
-            <Link href="/privacy">{privacy("footerLink")}</Link>
-            <Link href="/terms">{pages("terms")}</Link>
+            <SiteLink href="/impact">{impact("footerLink")}</SiteLink>
+            <SiteLink href="/privacy">{privacy("footerLink")}</SiteLink>
+            <SiteLink href="/terms">{pages("terms")}</SiteLink>
             <span>{t("footPlace")}</span>
           </div>
         </div>

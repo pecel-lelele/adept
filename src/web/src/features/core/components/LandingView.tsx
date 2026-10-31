@@ -25,7 +25,7 @@ import { getAccount } from "@/lib/auth/account";
 import { getSessionToken } from "@/lib/auth/session";
 
 import { teamCtaFor, type TeamCtaLink } from "../team-cta";
-import { AudienceRoot, AudienceToggle, type Audience } from "./AudienceSwitch";
+import { AudienceRoot, AudienceToggle } from "./AudienceSwitch";
 import { CvPreview } from "./CvPreview";
 import { LandingMotion } from "./LandingMotion";
 import { Marquee, Stepper, type StepItem } from "./LandingParts";
@@ -160,7 +160,7 @@ function visuals(t: T, o: Overview | null, team: boolean): ReactNode[] {
  * questions and a closing call to action. The "For me ⇄ For my team" switch re-themes the
  * page (light / deep green) and swaps the audience-specific parts.
  */
-export async function LandingView({ audience }: { audience: Audience }) {
+export async function LandingView() {
   const t = await getTranslations("ui.landing");
   const ta = await getTranslations("ui.auth");
   const [account, overview, sessionToken] = await Promise.all([
@@ -221,7 +221,7 @@ export async function LandingView({ audience }: { audience: Audience }) {
   );
 
   return (
-    <AudienceRoot initial={audience}>
+    <AudienceRoot>
       <LandingMotion />
       <SiteHeader signup={signup} audienceSwitch={<AudienceToggle />} />
       <main id="a-main">
@@ -267,7 +267,7 @@ export async function LandingView({ audience }: { audience: Audience }) {
             { label: t("m5"), icon: <Leaf size={22} strokeWidth={1.4} aria-hidden /> },
           ]}
         />
-        <section className="a-wrap a-section" aria-labelledby="start-heading">
+        <section id="start" className="a-wrap a-section" aria-labelledby="start-heading">
           <div className="a-section-intro" data-reveal>
             <div>
               <span className="a-eyebrow is-square">{t("startEyebrow")}</span>

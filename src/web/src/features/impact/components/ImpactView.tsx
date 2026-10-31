@@ -121,7 +121,7 @@ export async function ImpactView() {
   return (
     <div className="a-page">
       <SiteHeader />
-      <main id="a-main" className={`a-wrap ${styles.page}`}>
+      <main id="a-main" className={`a-wrap a-page-enter ${styles.page}`}>
         <header className={styles.intro}>
           <h1 className="a-display">{t("title")}</h1>
           <p>{t("honest")}</p>

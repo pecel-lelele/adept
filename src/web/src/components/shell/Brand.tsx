@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+import { SiteLink } from "./SiteLink";
+
 /** The Adept mark (partner design): an "A" whose green stroke is the step forward. */
 export function BrandMark({ size = 28 }: { size?: number }) {
   return (
@@ -19,13 +21,14 @@ export function BrandMark({ size = 28 }: { size?: number }) {
 }
 
 /** Mark + wordmark ("adept."), linking home. */
-export function BrandLogo({ href, label }: { href: string; label: string }) {
+export function BrandLogo({ href, label, publicSite = false }: { href: string; label: string; publicSite?: boolean }) {
+  const HomeLink = publicSite ? SiteLink : Link;
   return (
-    <Link href={href} className="a-brand" aria-label={label}>
+    <HomeLink href={href} className="a-brand" aria-label={label}>
       <BrandMark />
       <span>
         adept<span className="a-brand-dot">.</span>
       </span>
-    </Link>
+    </HomeLink>
   );
 }

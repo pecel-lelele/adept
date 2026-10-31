@@ -108,7 +108,7 @@ export async function AboutView() {
   return (
     <div className="a-page">
       <SiteHeader />
-      <main id="a-main" className={`a-wrap ${styles.page}`}>
+      <main id="a-main" className={`a-wrap a-page-enter ${styles.page}`}>
         <div className={styles.intro}>
           <div>
             <h1 className="a-display">{tl("navAbout")}</h1>

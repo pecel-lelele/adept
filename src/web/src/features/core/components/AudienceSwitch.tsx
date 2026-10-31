@@ -1,8 +1,9 @@
 "use client";
 
 import { Building2, UserRound } from "lucide-react";
+import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { createContext, useContext, type ReactNode } from "react";
 import { flushSync } from "react-dom";
 
 import { onRadioKeyDown, radioTabIndex } from "@/components/radioGroup";
@@ -25,15 +26,9 @@ type ViewTransitionDoc = Document & {
  * hero, which wipes down like a curtain (View Transitions, where supported).
  * The choice is mirrored in the URL (?for=teams) so it can be shared.
  */
-export function AudienceRoot({ initial, children }: { initial: Audience; children: ReactNode }) {
-  const [audience, setAudience] = useState<Audience>(initial);
-
-  useEffect(() => {
-    const url = new URL(window.location.href);
-    if (audience === "team") url.searchParams.set("for", "teams");
-    else url.searchParams.delete("for");
-    window.history.replaceState(null, "", url.pathname + url.search);
-  }, [audience]);
+export function AudienceRoot({ children }: { children: ReactNode }) {
+  const params = useSearchParams();
+  const audience: Audience = params.get("for") === "teams" ? "team" : "me";
 
   const set = (next: Audience) => {
     if (next === audience) return;
@@ -41,7 +36,13 @@ export function AudienceRoot({ initial, children }: { initial: Audience; childre
     const doc = document as ViewTransitionDoc;
     // Land on the other audience's hero, wherever the visitor was on this page.
     const swap = () => {
-      flushSync(() => setAudience(next));
+      const url = new URL(window.location.href);
+      if (next === "team") url.searchParams.set("for", "teams");
+      else url.searchParams.delete("for");
+      url.hash = "";
+      // Next syncs native history changes with useSearchParams. No mount effect may
+      // erase an incoming #features/#how or compete with client navigation/history.
+      flushSync(() => window.history.replaceState(null, "", url.pathname + url.search));
       window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
     };
     if (reduced || !doc.startViewTransition) {

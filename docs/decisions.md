@@ -3060,3 +3060,13 @@
 - **Affects**: `CvPreview`, new `CvOutlookGate`, `LandingView`, `ui.landing` messages (en, ms, zh), `tests/e2e/cv-preview.spec.ts`, `tests/web-cv-outlook-gate.test.ts`; no API schema change
 - **Replaces**: none
 - **PR / branch**: fix/org-signup-workspace-cookie (PR 116)
+
+### M4-104: Keep public navigation tied to the selected landing audience
+- **Date**: 2026-11-01
+- **Feature**: Core (public landing and navigation)
+- **Type**: UI
+- **Change**: The public audience comes from the URL, including after client navigation and browser history changes. Public header, mobile menu, brand and footer links carry `for=teams` through information pages and back to `#features` or `#how`; explicit individual/team footer choices override it. Audience switching updates the URL only when requested, so incoming section anchors are no longer erased. FAQ, Data & AI use and Impact & evidence reuse the existing page entrance animation and reduced-motion override.
+- **Why**: Landing state and hardcoded root links disagreed about the audience, while the mount effect removed section hashes. Using one URL source avoids stale state without adding storage, dependencies or a custom router.
+- **Affects**: public navigation and landing views; desktop/mobile browser regression tests; no API or database changes
+- **Replaces**: none
+- **PR / branch**: fix/core-public-navigation
