@@ -60,12 +60,12 @@
 
 | Input | Classification | Change test |
 |---|---|---|
-| RM6/basic and RM10/deeper employer seat-month, 40-seat 3-month paid pilot | Planning price hypothesis, not contract/revenue | Written quotes to 10 buyer decision-makers + signed paid invoice; 40×6×3=RM720, not RM2,880 (the latter is annual). |
+| RM15 Team and RM25 Business seat-month, blended RM20; 50-seat 3-month paid pilot | Planning price hypothesis, not contract/revenue | Written quotes to 10 buyer decision-makers + signed paid invoice; 50×25×3=RM3,750. |
 | 50 billed seats/org, 80% MAU, one plan + two role checks + four radar reads, 0.2 skill searches + 0.3 chats/MAU/month | Pure workload assumptions, not user telemetry | Instrument consented counters, p95 requests, paid provider usage. |
 | 3 support/verification hours per org-month at RM50 loaded MYR/hour | Pure labour assumptions, not wage/invoice | Time sheets, fully loaded salary/tax/overhead, onboarding separate; pilot 3×50=RM150/month. |
 | L4 at $0.75/h × 30 days ×2 periods/day ×90 billed seconds/period | Conditional illustration; SKU and runtime unknown | 5,400 s/3,600 = 1.5 h ×$0.75/h = $1.125 *if* actually charged; RunPod billing export. |
 | 720 DB compute-hours +5 mean stored GiB-month | Conditional illustration, not measured | 720×$0.16 +5×$0.35 = $116.95, excludes Autoscale and backup, actual compute mode/plan may differ. |
-| SAM example 1,000 qualified orgs×40 seats×RM6×12=RM2.88m/yr, SOM example 3 accounts×40×RM6×12=RM8,640/yr | Derived from wholly hypothetical eligibility, conversion and pricing | Qualify a buyer roster, track pipeline→procurement→invoice→renewal and support capacity. No numeric TAM claim. |
+| SAM example 1,000 qualified orgs×40 seats×RM20×12=RM9.6m/yr, SOM example 3 accounts×40×RM20×12=RM28,800/yr | Derived from wholly hypothetical eligibility, conversion and pricing | Qualify a buyer roster, track pipeline→procurement→invoice→renewal and support capacity. |
 
 ## Publication and freshness actions not performed
 

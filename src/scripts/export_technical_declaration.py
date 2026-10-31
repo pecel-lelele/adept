@@ -1,7 +1,7 @@
 """Fill the declaration template (see ``fill_submission_docx``).
 
 Run from the repository root. No network, model, or office automation is needed.
-``render_pdf`` is the styled A4 layout used by ``export_prd.py``.
+``render_pdf`` is a styled A4 layout for any tracked Markdown document.
 """
 
 from __future__ import annotations

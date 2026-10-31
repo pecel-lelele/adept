@@ -593,6 +593,16 @@
 - **Replaces**: none; presentation refinement of M4-098/M1-034/M1-043
 - **PR / branch**: feat/trends-radar-lists
 
+
+### TEAM-055: Replace the pitch-style PRD with a standalone product PRD
+- **Date**: 2026-11-01
+- **Feature**: all
+- **Type**: other
+- **Change**: `submission/SDC2026_Pecel-Lele_ProductPRD.pdf` is now a self-contained, product-focused PRD in the structure the team requested, including individual and organisation closed-loop flows. Its Markdown source and PDF exporter are removed so that they cannot regenerate the earlier document. The evidence register now states the RM15 and RM25 price hypotheses.
+- **Why**: The earlier PRD proposed RM6 to RM10 a seat and a RM44.6m serviceable market, which contradicted the pitch deck and final report (RM15 to RM25, RM149m). Team decision: the pitch deck governs the numbers. The PDF carries no repository references, so it is the artefact of record and is edited outside the repository.
+- **Affects**: submission documents only; no product behaviour
+- **Replaces**: none
+- **PR / branch**: docs/core-finalist-evidence
 ---
 
 ## M1: Trends & Scenarios (F2, F3)

@@ -1,6 +1,6 @@
 # Submission deliverables
 
-Reviewed 1 November 2026 against `main` `1e1073f` and the PR #113 submission sources. The three written products are separate: [Phase 2 final report](submission-final-report.md), [technical declaration](submission-technical-declaration.md), and [product PRD / pitch brief](final-pitch-prd.md). The report and declaration are unsigned Word files, and the PRD has a PDF copy. A historical proof screenshot is not a current build/usage verification; no document is marked submitted or signed.
+Reviewed 1 November 2026 against `main` `1e1073f` and the PR #113 submission sources. The three written products are separate: [Phase 2 final report](submission-final-report.md), [technical declaration](submission-technical-declaration.md), and [product PRD](../../submission/SDC2026_Pecel-Lele_ProductPRD.pdf). The report and declaration are unsigned Word files, and the PRD is a standalone PDF. A historical proof screenshot is not a current build/usage verification; no document is marked submitted or signed.
 
 | Deliverable | Location | Before submission |
 |---|---|---|
@@ -9,7 +9,7 @@ Reviewed 1 November 2026 against `main` `1e1073f` and the PR #113 submission sou
 | Phase 1 baseline | Phase 1 proposal PDF (git history) | Page 10 targets 100% catalogue-ID validity and <3-minute median on five synthetic cases; no invented 20% Phase 1 target. |
 | Phase 2 report | [Source](submission-final-report.md) · [unsigned Word file](../../submission/SDC2026_Pecel-Lele_Final.docx) | Fill private contact, IP/employment selections, final proof and leader signature; report measured outcome only after trials. |
 | Tools declaration | [Source](submission-technical-declaration.md) · [unsigned Word file](../../submission/SDC2026_Pecel-Lele_TechDeclaration.docx) | Check every team member's tools, models, media, licences and sponsor use; fill contact and sign. |
-| Product Requirements Document (for judges) | [PRD: product, market, business model and pilot plan](final-pitch-prd.md) · [portable PDF](../../submission/SDC2026_Pecel-Lele_ProductPRD.pdf) | Validate price and demand assumptions in the paid pilot. |
+| Product Requirements Document (for judges) | [PRD: standalone PDF](../../submission/SDC2026_Pecel-Lele_ProductPRD.pdf) | Validate price and demand assumptions in the paid pilot. |
 | Sponsor proofs | [Replit](../../submission/SDC2026_Pecel%20Lele_Replit_POU.pdf) · [RunPod](../../submission/SDC2026_Pecel%20Lele_Runpod_POU.pdf) | Historical screenshots only; do not change their dates or claim they show the current catalogue/production bill. |
 | Slides | [Team folder](https://drive.google.com/drive/folders/1oNEOcD5OXCK-iAAPoj3aXihO1cW77bTn?usp=sharing) | Create/export **final flattened PDF** at ≤15 slides and verify judge access. The current PRD is a plan, not a slide deck. |
 
