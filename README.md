@@ -15,8 +15,8 @@
 
 </div>
 
-> **Submission hub:** [Final report (Word)](submission/SDC2026_Pecel-Lele_Final.docx) ·
-> [Technical declaration (Word)](submission/SDC2026_Pecel-Lele_TechDeclaration.docx) ·
+> **Submission hub:** [Final report](submission/SDC2026_Pecel-Lele_Final.pdf) ·
+> [Technical declaration](submission/SDC2026_Pecel-Lele_TechDeclaration.pdf) ·
 > [Replit proof of use](submission/SDC2026_PecelLele_Replit_POU.pdf) ·
 > [RunPod proof of use](submission/SDC2026_PecelLele_Runpod_POU.pdf) ·
 > [PRD](submission/SDC2026_Pecel-Lele_PRD.pdf).
