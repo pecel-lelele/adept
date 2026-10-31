@@ -17,8 +17,8 @@
 
 > **Submission hub:** [Final report](submission/SDC2026_Pecel-Lele_Final.pdf) ·
 > [Technical declaration](submission/SDC2026_Pecel-Lele_TechDeclaration.pdf) ·
-> [Replit proof of use](submission/SDC2026_PecelLele_Replit_POU.pdf) ·
-> [RunPod proof of use](submission/SDC2026_PecelLele_Runpod_POU.pdf) ·
+> [Replit proof of use](submission/SDC2026_Pecel-Lele_Replit_POU.pdf) ·
+> [RunPod proof of use](submission/SDC2026_Pecel-Lele_Runpod_POU.pdf) ·
 > [PRD](submission/SDC2026_Pecel-Lele_PRD.pdf).
 > The checked-in PDFs are historical exports. Use the deliverables checklist to confirm
 > final versions, signatures and judge access before submitting.
