@@ -3061,13 +3061,12 @@
 - **Replaces**: none; completes M4-100
 - **PR / branch**: fix/core-dashboard-cleanup
 
-### M4-103: Fill the finalist templates exactly and measure the Phase 1 KPI
+### M4-103: Signed-out visitors get a log-in gate when the landing-page outlook cannot be returned
 - **Date**: 2026-11-01
-- **Feature**: Core (submission)
-- **Type**: method
-- **Change**: The final report and technical declaration now fill the organisers' Word templates in `submission/templates` through `src/scripts/fill_submission_docx.py`, which keeps every heading, prompt and table, with word limits enforced by a test. The PRD adopts the same plain style. `src/scripts/measure_catalogue_validity.py` measures the Phase 1 catalogue-ID KPI with the production pathway engine: 46 of 46 course IDs resolve on five synthetic personas in two scenarios. The preliminary PDF and proposal source are removed from HEAD.
-- **Why**: Section 4 must compare against the targets in the submitted Phase 1 PDF (100% catalogue-ID validity, median time-to-plan below three minutes), not a 20% reduction. The time-to-plan target has API timings only; human trials remain unrun, so it is not claimed as met.
-- **Pipeline** (data/ML only): five synthetic personas -> production matching -> production pathway engine -> course IDs compared with the catalogue seed -> 100.0% against a 100% target -> dated JSON evidence quoted in the report
-- **Affects**: submission PDFs and sources, evidence files; no runtime behaviour, contracts or schema
+- **Feature**: Core / F1 profile
+- **Type**: UI
+- **Change**: When saving CV skill ratings on the landing page fails for a visitor with no session, the "we couldn't calculate" error is replaced by a blurred panel with sign-up and log-in links, and the confirmed ratings are kept in the existing sign-up handoff. Visitors with a session token still see the error. The blurred area holds neutral shapes only (no text, numbers or score-like arcs, hidden from screen readers), because no result exists at that point. A successful guest save is unchanged.
+- **Why**: Product request. The guest endpoint is anonymous and does not need a login, so this gate hides a failed request (for example the 10 per minute limit shared by CV upload and save, or an API outage) rather than a permission rule; no outlook is implied or invented, and every failed status is treated the same for guests. The session token decides who counts as a guest because `getAccount()` also returns null during an outage. Alternative considered: keep the error for guests, which the request ruled out.
+- **Affects**: `CvPreview`, new `CvOutlookGate`, `LandingView`, `ui.landing` messages (en, ms, zh), `tests/e2e/cv-preview.spec.ts`, `tests/web-cv-outlook-gate.test.ts`; no API schema change
 - **Replaces**: none
-- **PR / branch**: #113, docs/core-finalist-evidence
+- **PR / branch**: fix/org-signup-workspace-cookie (PR 116)
