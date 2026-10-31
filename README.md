@@ -27,24 +27,24 @@
 
 | Field | Details |
 |---|---|
-| Team | **Pecel Lele** · four members |
+| Team | **Pecel Lele**  |
 | University | Xiamen University Malaysia |
 | Team leader | David Kurniawan |
 | Event | SDC XMUM Hackathon 2026 |
 | Domain | 1 · The Aiversecity Future-Ready Workforce |
-| Main goal | **SDG 4 · Quality Education** (especially targets 4.3 and 4.4) |
+| Main goal | **SDG 4 · Quality Education**  |
 | Supporting goals | SDGs 5, 8, 9 and 10 |
 
 ## Links
 
 | Resource | Destination |
 |---|---|
-| Source code | [GitHub repository](https://github.com/pecel-lelele/adept) |
-| Hosted demo | [Adept on Replit](https://adept-my.replit.app)  |
-| Replit project | [Project page](https://replit.com/@kylomaxcellino/adept) |
-| RunPod endpoints | [MiniLM](https://api.runpod.ai/v2/ta14jd0by2ijl2) · [Adi](https://api.runpod.ai/v2/b1dd8hy2hqo1nb/openai/v1) |
-| Slides | [Team folder](https://drive.google.com/drive/folders/1oNEOcD5OXCK-iAAPoj3aXihO1cW77bTn?usp=sharing) · check judge access |
-| Demo and pitch videos | [Team folder](https://drive.google.com/drive/folders/1tdSaHsHd1towg-bKghHUuSNn7jbI-LfN?usp=sharing) · select final files |
+| Source code | https://github.com/pecel-lelele/adept |
+| Hosted demo | https://adept-my.replit.app |
+| Replit project | https://replit.com/@kylomaxcellino/adept |
+| RunPod endpoints | https://api.runpod.ai/v2/ta14jd0by2ijl2 · https://api.runpod.ai/v2/b1dd8hy2hqo1nb/openai/v1 |
+| Slides | (https://drive.google.com/drive/folders/1oNEOcD5OXCK-iAAPoj3aXihO1cW77bTn?usp=sharing |
+| Demo and pitch videos | https://drive.google.com/drive/folders/1tdSaHsHd1towg-bKghHUuSNn7jbI-LfN?usp=sharing |
 | Operations | [Replit](replit.md) · [RunPod/MiniLM](src/pipelines/trends/runpod/DEPLOYMENT_HANDOFF.md) |
 
 ## Overview
