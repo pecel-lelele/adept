@@ -15,8 +15,8 @@
 
 </div>
 
-> **Submission hub:** [Proposal PDF](submission/SDC2026_Pecel-Lele_Preliminary.pdf) ·
-> [Technical declaration PDF](submission/SDC2026_Pecel-Lele_TechDeclaration.pdf) ·
+> **Submission hub:** [Final report (Word)](submission/SDC2026_Pecel-Lele_Final.docx) ·
+> [Technical declaration (Word)](submission/SDC2026_Pecel-Lele_TechDeclaration.docx) ·
 > [Replit proof of use](submission/SDC2026_Pecel%20Lele_Replit_POU.pdf) ·
 > [RunPod proof of use](submission/SDC2026_Pecel%20Lele_Runpod_POU.pdf) ·
 > [Deliverables and remaining checks](docs/submission/submission-deliverables.md).
@@ -626,9 +626,9 @@ Migrations are in [`src/db/migrations`](src/db/migrations). New changes always g
 
 ## Submission checklist
 
-- [x] Source, synthetic demo CVs, proposal and technical-declaration exports linked.
+- [x] Source, synthetic demo CVs, final report and technical-declaration exports linked.
 - [x] Replit and RunPod proof-of-use exports linked; their historical state is disclosed.
-- [ ] Confirm final PDFs/signatures and selected slide/video files against the latest app.
+- [ ] Confirm final PDFs/signatures and the final pitch deck against the latest app.
 - [ ] Check anonymous access to shared folders and the live demo revision.
 - [ ] Record the observed snapshot, source dates and actual demo/recording date.
 - [ ] Measure human KPI results before making any time-savings claim.
