@@ -624,14 +624,6 @@ Migrations are in [`src/db/migrations`](src/db/migrations). New changes always g
   recorded review on 30 October 2026); the proposed 20% time-saving goal is a target,
   not a measured result. See the [evidence checklist](docs/submission/rubric-check.md#evidence-still-outstanding).
 
-## Submission checklist
-
-- [x] Source, synthetic demo CVs, final report and technical-declaration exports linked.
-- [x] Replit and RunPod proof-of-use exports linked; their historical state is disclosed.
-- [ ] Confirm final PDFs/signatures and the final pitch deck against the latest app.
-- [ ] Check anonymous access to shared folders and the live demo revision.
-- [ ] Record the observed snapshot, source dates and actual demo/recording date.
-- [ ] Measure human KPI results before making any time-savings claim.
 
 The [deliverables guide](docs/submission/submission-deliverables.md) tracks further
 submission checks; a checked box above describes a repository link, not a final upload.
