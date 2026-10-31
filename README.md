@@ -608,21 +608,7 @@ Migrations are in [`src/db/migrations`](src/db/migrations). New changes always g
 | `docs/` | Architecture, methods, sources, decisions and submission writing |
 | `.github/workflows/` | CI, source checks, guarded manual jobs and daily trigger |
 
-## What works, and what comes next
 
-- **One connected journey:** confirmed skills feed the radar, explained role matches,
-  a chosen plan, progress and SDG reasons. The organisation workspace uses the same
-  engine with explicit sharing and small-cohort privacy gates.
-- **Traceable data:** the app shows observation windows and sources; its daily refresh
-  writes through the private Replit database. CI checks the build, synthetic browser
-  journeys and disposable PostgreSQL migrations without starting paid inference.
-- **Next evidence step:** verify the exact hosted revision, production migrations and
-  dated snapshot with synthetic accounts before the final demo. A model inference result
-  by itself does not establish that a snapshot was published.
-- **Next evaluation step:** run and review Gemini trend equivalence before switching
-  matchers. Human impact/KPI trials remain unrun (0 testers, 0 trials in the last
-  recorded review on 30 October 2026); the proposed 20% time-saving goal is a target,
-  not a measured result. See the [evidence checklist](docs/submission/rubric-check.md#evidence-still-outstanding).
 
 
 The [deliverables guide](docs/submission/submission-deliverables.md) tracks further
