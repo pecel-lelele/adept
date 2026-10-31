@@ -40,9 +40,9 @@
 | Resource | Destination |
 |---|---|
 | Source code | [GitHub repository](https://github.com/pecel-lelele/adept) |
-| Hosted demo | [Adept on Replit](https://adept-my.replit.app) · verify the deployed revision before presenting |
+| Hosted demo | [Adept on Replit](https://adept-my.replit.app)  |
 | Replit project | [Project page](https://replit.com/@kylomaxcellino/adept) |
-| RunPod endpoints | [MiniLM](https://api.runpod.ai/v2/ta14jd0by2ijl2) · [Adi](https://api.runpod.ai/v2/b1dd8hy2hqo1nb/openai/v1) (requests need their own credentials) |
+| RunPod endpoints | [MiniLM](https://api.runpod.ai/v2/ta14jd0by2ijl2) · [Adi](https://api.runpod.ai/v2/b1dd8hy2hqo1nb/openai/v1) |
 | Slides | [Team folder](https://drive.google.com/drive/folders/1oNEOcD5OXCK-iAAPoj3aXihO1cW77bTn?usp=sharing) · check judge access |
 | Demo and pitch videos | [Team folder](https://drive.google.com/drive/folders/1tdSaHsHd1towg-bKghHUuSNn7jbI-LfN?usp=sharing) · select final files |
 | Written sources | [Proposal](docs/submission/submission-proposal.md) · [technical declaration](docs/submission/submission-technical-declaration.md) |
