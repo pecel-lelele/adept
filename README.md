@@ -28,9 +28,7 @@
 > [Replit proof of use](submission/SDC2026_Pecel-Lele_Replit_POU.pdf) ·
 > [RunPod proof of use](submission/SDC2026_Pecel-Lele_Runpod_POU.pdf) ·
 > [PRD](submission/SDC2026_Pecel-Lele_PRD.pdf).
-> The checked-in PDFs are historical exports. Use the deliverables checklist to confirm
-> final versions, signatures and judge access before submitting.
-
+> 
 ## Team and track
 
 | Field | Details |
