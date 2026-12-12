@@ -1,0 +1,28 @@
+name: Keep demo API warm
+
+# Render's free web service sleeps after 15 idle minutes and needs about a minute to wake,
+# longer than the web proxy's 15 s API timeout, so the first visit after idle would fail.
+# This light ping keeps the demo responsive. It calls /api/v1/meta/version, which never
+# touches the database, so the Neon compute can still scale to zero between real visits.
+# Cost: one always-on free service uses ~744 of Render's 750 free hours per month.
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: keep-api-warm
+  cancel-in-progress: true
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      API_URL: ${{ vars.ADEPT_API_URL || 'https://adept-api.onrender.com' }}
+    steps:
+      - name: Ping API (no database access)
+        run: curl --silent --show-error --fail --max-time 90 --retry 2 "$API_URL/api/v1/meta/version"

@@ -1,0 +1,632 @@
+{
+ "notice": "Clearly synthetic demo population. No real people. Emails use the reserved .example TLD (RFC 2606). Created only through the public API.",
+ "orgs": [
+  {
+   "key": "bank",
+   "admin": {
+    "name": "Farah Zulkifli (Demo Bank HR)",
+    "email": "hr@demobank.example"
+   },
+   "organisation": {
+    "type": "company",
+    "name": "Demo Bank Berhad",
+    "industry": "Banking & financial services",
+    "size": 25
+   }
+  },
+  {
+   "key": "poly",
+   "admin": {
+    "name": "Hafiz Rahman (Career Centre)",
+    "email": "careers@demopoly.example"
+   },
+   "organisation": {
+    "type": "institution",
+    "name": "Demo Polytechnic Career Centre",
+    "industry": "TVET",
+    "size": 40
+   }
+  }
+ ],
+ "learners": [
+  {
+   "name": "Nur Hana",
+   "email": "nur.hana@demobank.example",
+   "org": "bank",
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "working",
+    "interests": [
+     "finance",
+     "operations",
+     "process improvement"
+    ],
+    "hours_per_week": 6,
+    "learning_style": "mixed",
+    "budget_myr": 500,
+    "hrd_eligible": true
+   },
+   "skills": [
+    {
+     "skill_id": "excel",
+     "level": 2
+    },
+    {
+     "skill_id": "customer-service",
+     "level": 2
+    },
+    {
+     "skill_id": "manual-data-entry",
+     "level": 2
+    },
+    {
+     "skill_id": "risk-compliance",
+     "level": 2
+    }
+   ],
+   "prefer_roles": [
+    "process-automation-analyst",
+    "business-analyst"
+   ],
+   "progress": {
+    "completed": 1,
+    "in_progress": 1
+   },
+   "source": "docs/demo-cvs/profiles.json#demo-nur-hana"
+  },
+  {
+   "name": "Imran Hakim",
+   "email": "imran.hakim@demobank.example",
+   "org": "bank",
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "working",
+    "interests": [
+     "finance",
+     "risk",
+     "data",
+     "compliance"
+    ],
+    "hours_per_week": 6,
+    "learning_style": "mixed",
+    "budget_myr": 500,
+    "hrd_eligible": true
+   },
+   "skills": [
+    {
+     "skill_id": "excel",
+     "level": 2
+    },
+    {
+     "skill_id": "sql",
+     "level": 2
+    },
+    {
+     "skill_id": "data-visualisation",
+     "level": 2
+    },
+    {
+     "skill_id": "ai-ethics",
+     "level": 2
+    },
+    {
+     "skill_id": "ai-literacy",
+     "level": 2
+    },
+    {
+     "skill_id": "risk-compliance",
+     "level": 2
+    }
+   ],
+   "prefer_roles": [
+    "responsible-ai-officer",
+    "business-intelligence-analysts"
+   ],
+   "progress": {
+    "completed": 2,
+    "in_progress": 0
+   },
+   "source": "docs/demo-cvs/profiles.json#demo-imran"
+  },
+  {
+   "name": "Aisyah",
+   "email": "aisyah@demobank.example",
+   "org": "bank",
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "working",
+    "interests": [
+     "data",
+     "finance",
+     "process improvement"
+    ],
+    "hours_per_week": 6,
+    "learning_style": "mixed",
+    "budget_myr": 500,
+    "hrd_eligible": true
+   },
+   "skills": [
+    {
+     "skill_id": "excel",
+     "level": 4
+    },
+    {
+     "skill_id": "risk-compliance",
+     "level": 3
+    },
+    {
+     "skill_id": "process-mapping",
+     "level": 2
+    },
+    {
+     "skill_id": "customer-service",
+     "level": 4
+    }
+   ],
+   "prefer_roles": [
+    "business-analyst",
+    "process-automation-analyst"
+   ],
+   "progress": {
+    "completed": 0,
+    "in_progress": 1
+   },
+   "source": "src/data/seed/personas#aisyah"
+  },
+  {
+   "name": "Daniel Wong",
+   "email": "daniel.wong@demobank.example",
+   "org": "bank",
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "working",
+    "interests": [
+     "customer",
+     "finance"
+    ],
+    "hours_per_week": 4,
+    "learning_style": "video",
+    "budget_myr": 300,
+    "hrd_eligible": true
+   },
+   "skills": [
+    {
+     "skill_id": "customer-service",
+     "level": 4
+    },
+    {
+     "skill_id": "customer-id-verification",
+     "level": 3
+    },
+    {
+     "skill_id": "bank-reconciliation",
+     "level": 3
+    },
+    {
+     "skill_id": "excel-basic",
+     "level": 3
+    },
+    {
+     "skill_id": "call-centre-scripted",
+     "level": 2
+    }
+   ],
+   "prefer_roles": [
+    "customer-success-specialist",
+    "business-analyst"
+   ],
+   "progress": {
+    "completed": 0,
+    "in_progress": 0
+   },
+   "source": "new synthetic fixture"
+  },
+  {
+   "name": "Priya Ramasamy",
+   "email": "priya.ramasamy@demobank.example",
+   "org": "bank",
+   "share_skills": false,
+   "questionnaire": {
+    "segment": "working",
+    "interests": [
+     "finance",
+     "risk",
+     "data"
+    ],
+    "hours_per_week": 8,
+    "learning_style": "reading",
+    "budget_myr": 1200,
+    "hrd_eligible": true
+   },
+   "skills": [
+    {
+     "skill_id": "accounting-reporting",
+     "level": 4
+    },
+    {
+     "skill_id": "audit-internal",
+     "level": 3
+    },
+    {
+     "skill_id": "financial-analysis",
+     "level": 3
+    },
+    {
+     "skill_id": "excel",
+     "level": 4
+    },
+    {
+     "skill_id": "data-privacy",
+     "level": 2
+    }
+   ],
+   "prefer_roles": [
+    "esg-sustainability-analyst",
+    "business-intelligence-analysts"
+   ],
+   "progress": {
+    "completed": 1,
+    "in_progress": 0
+   },
+   "source": "new synthetic fixture"
+  },
+  {
+   "name": "Wei Jie",
+   "email": "weijie@demopoly.example",
+   "org": "poly",
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "graduate",
+    "interests": [
+     "software",
+     "AI"
+    ],
+    "hours_per_week": 15,
+    "learning_style": "hands-on",
+    "budget_myr": 200,
+    "hrd_eligible": false
+   },
+   "skills": [
+    {
+     "skill_id": "python",
+     "level": 2
+    },
+    {
+     "skill_id": "sql",
+     "level": 2
+    }
+   ],
+   "prefer_roles": [
+    "machine-learning-engineer",
+    "data-engineer"
+   ],
+   "progress": {
+    "completed": 2,
+    "in_progress": 1
+   },
+   "source": "src/data/seed/personas#weijie"
+  },
+  {
+   "name": "Nurul Ain",
+   "email": "nurul.ain@demopoly.example",
+   "org": "poly",
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "graduate",
+    "interests": [
+     "data",
+     "analytics",
+     "healthcare"
+    ],
+    "hours_per_week": 12,
+    "learning_style": "mixed",
+    "budget_myr": 150,
+    "hrd_eligible": false
+   },
+   "skills": [
+    {
+     "skill_id": "excel",
+     "level": 3
+    },
+    {
+     "skill_id": "statistics",
+     "level": 2
+    },
+    {
+     "skill_id": "data-visualisation",
+     "level": 2
+    },
+    {
+     "skill_id": "python",
+     "level": 1
+    },
+    {
+     "skill_id": "healthcare-informatics",
+     "level": 1
+    }
+   ],
+   "prefer_roles": [
+    "health-informatics-specialist",
+    "data-analyst"
+   ],
+   "progress": {
+    "completed": 1,
+    "in_progress": 0
+   },
+   "source": "new synthetic fixture"
+  },
+  {
+   "name": "Kumar Selvam",
+   "email": "kumar.selvam@demopoly.example",
+   "org": "poly",
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "graduate",
+    "interests": [
+     "energy",
+     "engineering",
+     "sustainability"
+    ],
+    "hours_per_week": 10,
+    "learning_style": "hands-on",
+    "budget_myr": 250,
+    "hrd_eligible": false
+   },
+   "skills": [
+    {
+     "skill_id": "renewable-energy-systems",
+     "level": 2
+    },
+    {
+     "skill_id": "iot-systems",
+     "level": 2
+    },
+    {
+     "skill_id": "excel",
+     "level": 2
+    },
+    {
+     "skill_id": "energy-efficiency",
+     "level": 2
+    },
+    {
+     "skill_id": "project-management",
+     "level": 1
+    }
+   ],
+   "prefer_roles": [
+    "energy-manager",
+    "solar-pv-engineer"
+   ],
+   "progress": {
+    "completed": 0,
+    "in_progress": 1
+   },
+   "source": "new synthetic fixture"
+  },
+  {
+   "name": "Lim Jia Hui",
+   "email": "jiahui.lim@demopoly.example",
+   "org": "poly",
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "graduate",
+    "interests": [
+     "design",
+     "creative",
+     "marketing"
+    ],
+    "hours_per_week": 12,
+    "learning_style": "hands-on",
+    "budget_myr": 300,
+    "hrd_eligible": false
+   },
+   "skills": [
+    {
+     "skill_id": "ux-design",
+     "level": 2
+    },
+    {
+     "skill_id": "content-creation",
+     "level": 3
+    },
+    {
+     "skill_id": "digital-marketing",
+     "level": 2
+    },
+    {
+     "skill_id": "ux-research",
+     "level": 1
+    }
+   ],
+   "prefer_roles": [
+    "ux-designer",
+    "digital-marketing-specialist"
+   ],
+   "progress": {
+    "completed": 0,
+    "in_progress": 0
+   },
+   "source": "new synthetic fixture"
+  },
+  {
+   "name": "Adrian Lim",
+   "email": "adrian.lim@adept-demo.example",
+   "org": null,
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "working",
+    "interests": [
+     "data",
+     "analytics",
+     "software"
+    ],
+    "hours_per_week": 10,
+    "learning_style": "mixed",
+    "budget_myr": 300,
+    "hrd_eligible": false
+   },
+   "skills": [
+    {
+     "skill_id": "sql",
+     "level": 2
+    },
+    {
+     "skill_id": "python",
+     "level": 2
+    },
+    {
+     "skill_id": "excel",
+     "level": 2
+    },
+    {
+     "skill_id": "data-visualisation",
+     "level": 2
+    }
+   ],
+   "prefer_roles": [
+    "data-engineer",
+    "machine-learning-engineer"
+   ],
+   "progress": {
+    "completed": 1,
+    "in_progress": 1
+   },
+   "source": "docs/demo-cvs/profiles.json#demo-adrian"
+  },
+  {
+   "name": "Sofia Tan",
+   "email": "sofia.tan@adept-demo.example",
+   "org": null,
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "working",
+    "interests": [
+     "process improvement",
+     "operations",
+     "automation"
+    ],
+    "hours_per_week": 8,
+    "learning_style": "hands-on",
+    "budget_myr": 800,
+    "hrd_eligible": true
+   },
+   "skills": [
+    {
+     "skill_id": "process-mapping",
+     "level": 2
+    },
+    {
+     "skill_id": "rpa",
+     "level": 2
+    },
+    {
+     "skill_id": "python",
+     "level": 2
+    },
+    {
+     "skill_id": "sql",
+     "level": 2
+    },
+    {
+     "skill_id": "ai-literacy",
+     "level": 2
+    },
+    {
+     "skill_id": "ai-ethics",
+     "level": 2
+    }
+   ],
+   "prefer_roles": [
+    "ai-operations-specialist",
+    "process-automation-analyst"
+   ],
+   "progress": {
+    "completed": 1,
+    "in_progress": 0
+   },
+   "source": "docs/demo-cvs/profiles.json#demo-sofia"
+  },
+  {
+   "name": "Meera Anand",
+   "email": "meera.anand@adept-demo.example",
+   "org": null,
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "switcher",
+    "interests": [
+     "operations",
+     "analytics",
+     "process improvement"
+    ],
+    "hours_per_week": 8,
+    "learning_style": "hands-on",
+    "budget_myr": 800,
+    "hrd_eligible": true
+   },
+   "skills": [
+    {
+     "skill_id": "logistics-planning",
+     "level": 2
+    },
+    {
+     "skill_id": "excel",
+     "level": 2
+    },
+    {
+     "skill_id": "process-mapping",
+     "level": 2
+    },
+    {
+     "skill_id": "customer-service",
+     "level": 2
+    }
+   ],
+   "prefer_roles": [
+    "supply-chain-analyst",
+    "logistics-supervisor"
+   ],
+   "progress": {
+    "completed": 0,
+    "in_progress": 1
+   },
+   "source": "docs/demo-cvs/profiles.json#demo-meera"
+  },
+  {
+   "name": "Ravi",
+   "email": "ravi@adept-demo.example",
+   "org": null,
+   "share_skills": true,
+   "questionnaire": {
+    "segment": "switcher",
+    "interests": [
+     "operations",
+     "analytics"
+    ],
+    "hours_per_week": 8,
+    "learning_style": "mixed",
+    "budget_myr": 800,
+    "hrd_eligible": true
+   },
+   "skills": [
+    {
+     "skill_id": "logistics-planning",
+     "level": 4
+    },
+    {
+     "skill_id": "excel",
+     "level": 3
+    }
+   ],
+   "prefer_roles": [
+    "supply-chain-analyst",
+    "business-analyst"
+   ],
+   "progress": {
+    "completed": 0,
+    "in_progress": 0
+   },
+   "source": "src/data/seed/personas#ravi"
+  }
+ ]
+}
