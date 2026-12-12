@@ -603,6 +603,17 @@
 - **Affects**: submission documents only; no product behaviour
 - **Replaces**: none
 - **PR / branch**: docs/core-finalist-evidence
+
+### TEAM-056: Host the demo on Vercel, Render and Neon after Replit was unpublished
+- **Date**: 2026-12-12
+- **Feature**: Core (deploy) and all features' demo data
+- **Type**: other | dependency
+- **Change**: The public demo moves from Replit to three free tiers: Next.js on Vercel (`src/web`, build `next build --webpack`), FastAPI on a Render free web service from `src/docker/api.Dockerfile`, and PostgreSQL 16 + pgvector on Neon (direct, non-pooled connection). Schema and reference data were loaded once with `boot.py migrate`; demo people come from `src/scripts/demo_population.mjs` and `docs/demo-population/population.json`, created only through the public API. An optional workflow pings `/api/v1/meta/version` to keep Render warm.
+- **Why**: The Replit deployment and its managed PostgreSQL were unpublished when the credits ran out, taking all runtime data with them. Vercel serverless was rejected for the API because data refresh runs in an in-process background thread that a frozen function would never finish. Cloud Run needs a billing card. Render's free tier needs no card but sleeps after 15 idle minutes (~1 min wake), longer than the web proxy's 15 s API timeout, hence the keep-alive. Neon's free tier scales to zero; the API pool (`min_size=0`, `max_idle=300`) and the database-free ping let it sleep. Demo users are created through sign-up, as `src/db/seed.py` requires, so password hashing, session versions and workspace integrity checks apply.
+- **Pipeline**: catalogue seed (`src/data/seed`) + 15 clearly synthetic people (8 existing personas/demo CVs, 5 new; reserved `.example` emails) -> public API sign-up, intake, confirmed catalogue skills -> production matcher ranks roles; each person's plan targets an engine-ranked role -> production pathway engine plans courses; progress follows stated weekly hours -> validated on a disposable local PostgreSQL 16 + pgvector (zero catalogue violations, idempotent re-run, identical production row counts) -> served at https://adept-ten.vercel.app.
+- **Affects**: Deployment only; no API, contract, schema, model or scoring change. Known limits: the trend history chart (`/trends/series`) stays empty until an authorised live refresh fills the paper store with real arXiv evidence (never fabricated); no API writes `org_regions`, so the two demo organisations' states were inserted once by SQL mirroring `src/data/seed/sdg/org_regions.csv` (`docs/demo-population/org_regions.sql`); free tiers run at 0.1 CPU and offer no uptime guarantee. `AGENTS.md` still names Replit as the deployment database and needs an instruction-maintenance update.
+- **Replaces**: none (deployment notes in README/replit.md remain valid for a Replit deployment)
+- **PR / branch**: chore/core-render-neon-deploy
 ---
 
 ## M1: Trends & Scenarios (F2, F3)
